@@ -2,6 +2,8 @@
 **Shapelet Enhancer**
 
 ---
+<img width="1039" height="378" alt="图片" src="https://github.com/user-attachments/assets/9e69c124-3c3e-49b6-85c7-390abb6888d2" />
+
 
 ## 1) Paper
 **Title**: *Shapeleter: Shapelet Enhancer via Multiview Positional Embedding for Time Series Classification*  
