@@ -38,7 +38,7 @@ aeon 1.7.0 provides `aeon.classification.shapelet_based.ShapeleterClassifier`. U
 
 ## Benchmark results
 
-The figure summarizes the classification ranks of Shapeleter and the shapelet-based comparators.
+The figure summarizes the classification ranks of Shapeleter and the shapelet-based comparators on 112 UCR datasets.
 
 ![Critical difference diagram comparing Shapeleter with four shapelet-based classifiers](https://github.com/user-attachments/assets/9e69c124-3c3e-49b6-85c7-390abb6888d2)
 
